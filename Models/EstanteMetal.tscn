@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cemdenoneeq32"]
+
+[ext_resource type="PackedScene" uid="uid://b172tfqhsh1rk" path="res://Models/estante_metal.glb" id="1_wy4ko"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3c3jm"]
+size = Vector3(1.7091064, 1.3829803, 0.65283203)
+
+[node name="estante_metal" unique_id=1509996082 instance=ExtResource("1_wy4ko")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="1" unique_id=37061126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0033569336, -0.04824066, 0.0007324219)
+shape = SubResource("BoxShape3D_3c3jm")

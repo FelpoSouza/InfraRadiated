@@ -51,6 +51,11 @@
 [ext_resource type="PackedScene" uid="uid://x2qf11a55lql" path="res://Objects/Piabanehro.tscn" id="48_ldvd6"]
 [ext_resource type="PackedScene" uid="uid://bm7ewvtqh6txv" path="res://Objects/Chuveiro.tscn" id="49_84i1s"]
 [ext_resource type="PackedScene" uid="uid://joy5mx4ldgnx" path="res://Scenes/Items/InvItem/keyGenerator.tscn" id="51_o6lc4"]
+[ext_resource type="PackedScene" uid="uid://cemdenoneeq32" path="res://Models/EstanteMetal.tscn" id="52_ahr0v"]
+[ext_resource type="PackedScene" uid="uid://dhervfr7g04dn" path="res://Models/Gerador.tscn" id="52_us8lx"]
+[ext_resource type="PackedScene" uid="uid://b5b0ap0wstw56" path="res://Objects/Caixa.tscn" id="54_fpq6h"]
+[ext_resource type="PackedScene" uid="uid://y1pskokgfppo" path="res://Models/porta22.tscn" id="54_l7wh4"]
+[ext_resource type="PackedScene" uid="uid://dujjyrpif8epe" path="res://Models/teto2.glb" id="56_lfvnh"]
 
 [sub_resource type="Resource" id="Resource_ebfwc"]
 script = ExtResource("5_c3sq0")
@@ -75,6 +80,9 @@ metadata/_custom_type_script = "uid://bcdht27so0doc"
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_poanh"]
 size = Vector3(0.9354248, 1.480278, 0.6816406)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l7wh4"]
+size = Vector3(0.52721405, 0.8574219, 0.10618591)
 
 [node name="Node3D" type="Node3D" unique_id=1234331050]
 
@@ -149,6 +157,46 @@ light_indirect_energy = 4.0
 light_volumetric_fog_energy = 6.0
 light_size = 1.0
 omni_range = 6.5
+
+[node name="OmniLight3D8" type="OmniLight3D" parent="." unique_id=779857610]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.731824, 3.105805, -27.480791)
+light_color = Color(1, 0.9647059, 0.8745098, 1)
+light_energy = 8.0
+light_indirect_energy = 4.0
+light_volumetric_fog_energy = 6.0
+light_size = 1.0
+omni_range = 6.5
+omni_attenuation = 2.0
+
+[node name="OmniLight3D9" type="OmniLight3D" parent="." unique_id=1310758860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.160819, 3.105805, -27.480791)
+light_color = Color(1, 0.9647059, 0.8745098, 1)
+light_energy = 8.0
+light_indirect_energy = 4.0
+light_volumetric_fog_energy = 6.0
+light_size = 1.0
+omni_range = 6.5
+omni_attenuation = 2.0
+
+[node name="OmniLight3D10" type="OmniLight3D" parent="." unique_id=409703576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.535255, 3.105805, -28.855421)
+light_color = Color(1, 0.9647059, 0.8745098, 1)
+light_energy = 8.0
+light_indirect_energy = 4.0
+light_volumetric_fog_energy = 6.0
+light_size = 1.0
+omni_range = 6.5
+omni_attenuation = 2.0
+
+[node name="OmniLight3D11" type="OmniLight3D" parent="." unique_id=2021585320]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.535255, 3.105805, -25.289246)
+light_color = Color(1, 0.9647059, 0.8745098, 1)
+light_energy = 8.0
+light_indirect_energy = 4.0
+light_volumetric_fog_energy = 6.0
+light_size = 1.0
+omni_range = 6.5
+omni_attenuation = 2.0
 
 [node name="OmniLight3D5" type="OmniLight3D" parent="." unique_id=475745131]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 3.105805, -13)
@@ -361,9 +409,9 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 16.1
 transform = Transform3D(0.08308651, 0, 0.99654233, 0, 1, 0, -0.99654233, 0, 0.08308651, 11.797564, -0.25390673, -13.831001)
 
 [node name="lixo3" parent="objetos/banheiro" unique_id=892820516 instance=ExtResource("32_8aen5")]
-transform = Transform3D(0.23980485, 0.28920233, 0.92674464, -0.2727973, 0.9362103, -0.22156705, -0.93170553, -0.19968058, 0.30340135, 11.739975, -0.43919456, -13.140279)
+transform = Transform3D(0.23980485, 0.28920233, 0.92674464, -0.2727973, 0.9362103, -0.22156705, -0.93170553, -0.19968058, 0.30340135, 11.731127, -0.43919408, -13.145492)
 
-[node name="detritos1" parent="objetos/banheiro" unique_id=1375826978 instance=ExtResource("26_hdnp8")]
+[node name="detritos1" parent="objetos/banheiro" unique_id=978883382 instance=ExtResource("26_hdnp8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.939284, -0.32589203, -9.865916)
 
 [node name="detritos5" parent="objetos/banheiro" unique_id=1368501100 instance=ExtResource("27_5bfh5")]
@@ -391,8 +439,110 @@ transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 12.99793, 4.7683716e-07, -13.
 [node name="teto2" parent="." unique_id=868583259 instance=ExtResource("30_5bfh5")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.784724, 0, 3.5650845, -10.112914)
 
+[node name="teto3" parent="." unique_id=438992705 instance=ExtResource("56_lfvnh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.367533, 3.4775348, -26.591454)
+
 [node name="armario2" parent="." unique_id=1305460435 instance=ExtResource("38_xf7o5")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.7356539, 0.69225883, -11.743572)
 
 [node name="KeyGenerator" parent="." unique_id=1354103293 instance=ExtResource("51_o6lc4")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -4, 0.5, -14)
+
+[node name="casinhaprops" type="Node" parent="KeyGenerator" unique_id=755255267]
+
+[node name="estante2" parent="KeyGenerator/casinhaprops" unique_id=1628985082 instance=ExtResource("44_agblh")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.6283078, 0.74609375, -29.690254)
+
+[node name="detritos6" parent="KeyGenerator/casinhaprops" unique_id=1375826978 instance=ExtResource("26_hdnp8")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4.2277904, -0.34932384, -24.81881)
+
+[node name="detritos7" parent="KeyGenerator/casinhaprops" unique_id=898787910 instance=ExtResource("26_hdnp8")]
+transform = Transform3D(-0.7, 0, -1.0569706e-07, 0, 0.7, 0, 1.0569706e-07, 0, -0.7, 12.1108055, -0.2529033, -28.414469)
+
+[node name="detritos5" parent="KeyGenerator/casinhaprops" unique_id=1770429056 instance=ExtResource("27_5bfh5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.680514, -0.28630525, -25.781239)
+
+[node name="detritos8" parent="KeyGenerator/casinhaprops" unique_id=1332851916 instance=ExtResource("27_5bfh5")]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 21.994457, -0.28630525, -30.061285)
+
+[node name="lixo8" parent="KeyGenerator/casinhaprops" unique_id=767935258 instance=ExtResource("32_8aen5")]
+transform = Transform3D(-0.07095775, 0, -0.9974793, 0, 1, 0, 0.9974793, 0, -0.07095775, 3.5498893, -0.4241575, -25.82991)
+
+[node name="lixo9" parent="KeyGenerator/casinhaprops" unique_id=1892256291 instance=ExtResource("32_8aen5")]
+transform = Transform3D(-0.036378413, 0.030082911, -0.81946313, -0.011821893, 0.8201647, 0.030633414, 0.8199301, 0.013160004, -0.035916064, 3.6202457, -0.4241575, -26.468338)
+
+[node name="lixo15" parent="KeyGenerator/casinhaprops" unique_id=675682473 instance=ExtResource("32_8aen5")]
+transform = Transform3D(-0.07095775, 0, -0.9974793, 0, 1, 0, 0.9974793, 0, -0.07095775, 14.388554, -0.4241575, -23.49195)
+
+[node name="lixo16" parent="KeyGenerator/casinhaprops" unique_id=1767234676 instance=ExtResource("32_8aen5")]
+transform = Transform3D(-0.036378413, 0.030082911, -0.81946313, -0.011821893, 0.8201647, 0.030633414, 0.8199301, 0.013160004, -0.035916064, 14.45891, -0.4241575, -24.130377)
+
+[node name="lixo10" parent="KeyGenerator/casinhaprops" unique_id=1037578092 instance=ExtResource("32_8aen5")]
+transform = Transform3D(-0.07095775, 0, -0.9974793, 0, 1, 0, 0.9974793, 0, -0.07095775, 8.19131, -0.4241575, -23.754906)
+
+[node name="lixo11" parent="KeyGenerator/casinhaprops" unique_id=1623670778 instance=ExtResource("32_8aen5")]
+transform = Transform3D(-0.036378413, 0.030082911, -0.81946313, -0.011821893, 0.8201647, 0.030633414, 0.8199301, 0.013160004, -0.035916064, 8.261666, -0.4241575, -24.393333)
+
+[node name="lixo12" parent="KeyGenerator/casinhaprops" unique_id=444935347 instance=ExtResource("32_8aen5")]
+transform = Transform3D(-0.07095775, 0, -0.9974793, 0, 1, 0, 0.9974793, 0, -0.07095775, 22.367249, -0.4080032, -23.620628)
+
+[node name="lixo13" parent="KeyGenerator/casinhaprops" unique_id=740158861 instance=ExtResource("32_8aen5")]
+transform = Transform3D(-0.036378413, 0.030082911, -0.81946313, -0.011821893, 0.8201647, 0.030633414, 0.8199301, 0.013160004, -0.035916064, 22.437605, -0.4080032, -24.259056)
+
+[node name="lixo14" parent="KeyGenerator/casinhaprops" unique_id=1970218659 instance=ExtResource("32_8aen5")]
+transform = Transform3D(-0.036378413, 0.030082911, -0.81946313, -0.011821893, 0.8201647, 0.030633414, 0.8199301, 0.013160004, -0.035916064, 21.646135, -0.4080032, -23.561134)
+
+[node name="vidro8" parent="KeyGenerator/casinhaprops" unique_id=422362734 instance=ExtResource("34_xf7o5")]
+transform = Transform3D(-0.6773641, 0, 0.73564804, 0, 1, 0, -0.73564804, 0, -0.6773641, 5.2874203, -0.2204691, -29.651264)
+
+[node name="vidro9" parent="KeyGenerator/casinhaprops" unique_id=1172585762 instance=ExtResource("34_xf7o5")]
+transform = Transform3D(-0.6773641, 0, 0.73564804, 0, 1, 0, -0.73564804, 0, -0.6773641, 21.012766, -0.2204691, -24.751863)
+
+[node name="vidro2" parent="KeyGenerator/casinhaprops" unique_id=1803352608 instance=ExtResource("28_g8vmv")]
+transform = Transform3D(-0.8994205, 0, -0.4370844, 0, 1, 0, 0.4370844, 0, -0.8994205, 16.86103, -0.22722645, -29.102118)
+
+[node name="caixa" parent="KeyGenerator/casinhaprops" unique_id=1918707809 instance=ExtResource("54_fpq6h")]
+transform = Transform3D(0.79999965, 0.00021657847, 0.0007460947, -0.00022016671, 0.7999907, 0.0038456977, -0.0007450437, -0.003845901, 0.7999904, 6.920121, 0.13698108, -23.687185)
+
+[node name="caixa3" parent="KeyGenerator/casinhaprops" unique_id=2042051895 instance=ExtResource("54_fpq6h")]
+transform = Transform3D(0.79999965, 0.00021657847, 0.0007460947, -0.00022016671, 0.7999907, 0.0038456977, -0.0007450437, -0.003845901, 0.7999904, 14.29887, 0.13399169, -25.15156)
+
+[node name="caixa4" parent="KeyGenerator/casinhaprops" unique_id=2052432738 instance=ExtResource("54_fpq6h")]
+transform = Transform3D(0.79999965, 0.00021657847, 0.0007460947, -0.00022016671, 0.7999907, 0.0038456977, -0.0007450437, -0.003845901, 0.7999904, 14.298046, 0.12974232, -26.035522)
+
+[node name="caixa5" parent="KeyGenerator/casinhaprops" unique_id=1948906445 instance=ExtResource("54_fpq6h")]
+transform = Transform3D(0.75990593, 0.00021657847, 0.2500859, -0.0014079827, 0.7999907, 0.0035854497, -0.25008205, -0.003845901, 0.75989753, 14.189221, 0.9367181, -25.665026)
+
+[node name="caixa6" parent="KeyGenerator/casinhaprops" unique_id=1412013342 instance=ExtResource("54_fpq6h")]
+transform = Transform3D(-0.01046272, -0.0038482475, 0.7999223, -0.00022016668, 0.79999065, 0.003845697, -0.7999315, -0.00016984603, -0.01046366, 19.89999, 0.13399169, -23.815306)
+
+[node name="caixa7" parent="KeyGenerator/casinhaprops" unique_id=888269561 instance=ExtResource("54_fpq6h")]
+transform = Transform3D(-0.01046272, -0.0038482475, 0.7999223, -0.00022016668, 0.79999065, 0.003845697, -0.7999315, -0.00016984603, -0.01046366, 19.016104, 0.12974232, -23.803745)
+
+[node name="caixa8" parent="KeyGenerator/casinhaprops" unique_id=2017120166 instance=ExtResource("54_fpq6h")]
+transform = Transform3D(-0.25929427, -0.0038482482, 0.75680363, -0.0014079825, 0.79999065, 0.0035854494, -0.756812, -0.00016984517, -0.25929803, 19.387896, 0.9367181, -23.699429)
+
+[node name="caixa2" parent="KeyGenerator/casinhaprops" unique_id=2116100123 instance=ExtResource("54_fpq6h")]
+transform = Transform3D(0.5999997, 0.00016243383, 0.00055957097, -0.00016512502, 0.599993, 0.002884273, -0.0005587827, -0.0028844257, 0.5999928, 6.1766796, 0.048377767, -23.973196)
+
+[node name="estante_metal" parent="KeyGenerator/casinhaprops" unique_id=1509996082 instance=ExtResource("52_ahr0v")]
+transform = Transform3D(1.4, 0, 0, 0, 1.4, 0, 0, 0, 1.4, 17.909248, 0.76013255, -30.269592)
+
+[node name="estante_metal2" parent="KeyGenerator/casinhaprops" unique_id=1729604529 instance=ExtResource("52_ahr0v")]
+transform = Transform3D(1.4, 0, 0, 0, 1.4, 0, 0, 0, 1.4, 15.411863, 0.76013255, -30.269592)
+
+[node name="estante_metal3" parent="KeyGenerator/casinhaprops" unique_id=1826248920 instance=ExtResource("52_ahr0v")]
+transform = Transform3D(-6.119594e-08, 0, 1.4, 0, 1.4, 0, -1.4, 0, -6.119594e-08, 9.821027, 0.741748, -24.575054)
+
+[node name="gerador" parent="KeyGenerator/casinhaprops" unique_id=937465566 instance=ExtResource("52_us8lx")]
+transform = Transform3D(-2.1855694e-08, 0, 0.5, 0, 0.5, 0, -0.5, 0, -2.1855694e-08, 15.661007, -0.20339167, -24.990139)
+
+[node name="portafundo" type="StaticBody3D" parent="KeyGenerator" unique_id=1284286505]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.505, -0.502, -4.571)
+
+[node name="portas" parent="KeyGenerator/portafundo" unique_id=662777667 instance=ExtResource("54_l7wh4")]
+transform = Transform3D(-0.5284377, 0, -4.371139e-08, 0, 0.5, 0, 4.619749e-08, 0, -0.5, 0.00025463104, -7.2956085e-05, -0.0004491806)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="KeyGenerator/portafundo" unique_id=131589957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0005912781, 0.42754567, -0.021705627)
+shape = SubResource("BoxShape3D_l7wh4")

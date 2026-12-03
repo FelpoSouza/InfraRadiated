@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dhervfr7g04dn"]
+
+[ext_resource type="PackedScene" uid="uid://bnbiy6ix047gc" path="res://Models/gerador.glb" id="1_7gvcd"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jpjuu"]
+size = Vector3(2.0064087, 1.753418, 1.5744629)
+
+[node name="gerador" unique_id=937465566 instance=ExtResource("1_7gvcd")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="4" unique_id=533232875]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0027770996, 0.842839, 0.019897461)
+shape = SubResource("BoxShape3D_jpjuu")
