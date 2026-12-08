@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dsg7vvmh3dyfo"]
+
+[resource]
+resource_name = "outros"
+cull_mode = 2
+metallic = 1.0

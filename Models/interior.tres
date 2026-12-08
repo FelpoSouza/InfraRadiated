@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ce3724ic3rj5v"]
+
+[resource]
+resource_name = "interior"
+cull_mode = 2
+metallic = 1.0

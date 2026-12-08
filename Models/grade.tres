@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dpno3fwaourb8"]
+
+[ext_resource type="Texture2D" uid="uid://bigt21wkloctp" path="res://Models/grid color.png" id="1_dkl6l"]
+
+[resource]
+transparency = 1
+albedo_texture = ExtResource("1_dkl6l")

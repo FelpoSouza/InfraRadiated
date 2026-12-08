@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dllu0g5q7dnsi"]
+
+[resource]
+resource_name = "carcaça"
+cull_mode = 2
+metallic = 1.0

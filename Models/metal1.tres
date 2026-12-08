@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bl2evfy3it0md"]
+
+[resource]
+resource_name = "metal1"
+cull_mode = 2
+metallic = 1.0

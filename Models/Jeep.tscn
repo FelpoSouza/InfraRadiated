@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dptqv2h0ikqyx"]
+
+[ext_resource type="PackedScene" uid="uid://do73ivqpgqq0k" path="res://Models/jeep.glb" id="1_hrkjf"]
+[ext_resource type="Material" uid="uid://dox31j4kaile3" path="res://Models/vidro.tres" id="2_36hwq"]
+[ext_resource type="Material" uid="uid://dpno3fwaourb8" path="res://Models/grade.tres" id="3_i6sr4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hjkpb"]
+size = Vector3(2.78833, 3.0509033, 6.432617)
+
+[node name="jeep" unique_id=1843281069 instance=ExtResource("1_hrkjf")]
+
+[node name="Cube_025" parent="." index="15" unique_id=1050047177]
+surface_material_override/0 = ExtResource("2_36hwq")
+
+[node name="Cube_026" parent="." index="16" unique_id=213048328]
+surface_material_override/0 = ExtResource("2_36hwq")
+
+[node name="Cube_027" parent="." index="17" unique_id=1036145463]
+surface_material_override/0 = ExtResource("3_i6sr4")
+
+[node name="Cube_028" parent="." index="18" unique_id=1074278042]
+surface_material_override/0 = ExtResource("3_i6sr4")
+
+[node name="Cube_030" parent="." index="23" unique_id=1123668146]
+surface_material_override/0 = ExtResource("3_i6sr4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="26" unique_id=1323537642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0057373047, -0.3710327, -0.2836914)
+shape = SubResource("BoxShape3D_hjkpb")
