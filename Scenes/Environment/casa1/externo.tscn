@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c2274ef8shf6g"]
 
 [ext_resource type="MeshLibrary" uid="uid://cfvq621tdlg8i" path="res://Scenes/Objects/BlockLibrary/ParedesExterno.tres" id="1_k31jd"]
+[ext_resource type="Script" uid="uid://nwvpd5k4x7kt" path="res://Scenes/Environment/Transition/LoadInScene.gd" id="1_l64v1"]
 [ext_resource type="Texture2D" uid="uid://dxl658obv1srr" path="res://Resources/Shaders/valley_of_desolation_1k.exr" id="1_whouw"]
 [ext_resource type="PackedScene" uid="uid://b0n4j4y30wohy" path="res://Objects/Casamolde.tscn" id="2_32mox"]
 [ext_resource type="PackedScene" uid="uid://bbwew1lpl0j31" path="res://Objects/Arbusto.tscn" id="3_akkwk"]
@@ -17,6 +18,7 @@
 [ext_resource type="PackedScene" uid="uid://cgljn3djirnml" path="res://Models/Casinhamolde.tscn" id="14_xw0iy"]
 [ext_resource type="PackedScene" uid="uid://y1pskokgfppo" path="res://Models/porta22.tscn" id="15_xnoxr"]
 [ext_resource type="PackedScene" uid="uid://dptqv2h0ikqyx" path="res://Models/Jeep.tscn" id="17_lc3tj"]
+[ext_resource type="PackedScene" uid="uid://bjwokm8q3335r" path="res://Scenes/Characters/Player/Player.tscn" id="18_bp2ul"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_lc3tj"]
 panorama = ExtResource("1_whouw")
@@ -33,6 +35,7 @@ tonemap_mode = 2
 size = Vector3(8.77002, 2.5145264, 13.275513)
 
 [node name="Node3D" type="Node3D" unique_id=1432708689]
+script = ExtResource("1_l64v1")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=860515546]
 environment = SubResource("Environment_l64v1")
@@ -414,7 +417,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.0275607, 0.872553, 20.25834
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24171829, 0.872553, 20.850128)
 
 [node name="grama32" parent="grama108" unique_id=147397382 instance=ExtResource("9_s5eeu")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1519508, 0.872553, 21.77394)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1519508, 1.872553, 21.77394)
 
 [node name="grama33" parent="grama108" unique_id=1711920972 instance=ExtResource("9_s5eeu")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.14299583, 0.872553, 28.973236)
@@ -623,3 +626,9 @@ shape = SubResource("BoxShape3D_lc3tj")
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1951662901]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.178534, 2.102417, 40.32327)
 shape = SubResource("BoxShape3D_lc3tj")
+
+[node name="Player" parent="." unique_id=1655873123 instance=ExtResource("18_bp2ul")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.9, 22)
+
+[node name="House_Front" type="Marker3D" parent="." unique_id=568221611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2.2, 20)

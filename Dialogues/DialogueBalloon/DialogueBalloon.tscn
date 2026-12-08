@@ -171,6 +171,16 @@ polygon = PackedVector2Array(0, 0, 10, 10, 20, 0)
 libraries/ = SubResource("AnimationLibrary_1337t")
 autoplay = &"progress"
 
+[node name="PatienceBar" type="ProgressBar" parent="Balloon" unique_id=2086679584]
+layout_mode = 0
+offset_left = 31.5
+offset_top = 496.0
+offset_right = 612.5
+offset_bottom = 500.0
+scale = Vector2(1, 4.205)
+value = 10.0
+show_percentage = false
+
 [node name="ResponsesMenu" type="VBoxContainer" parent="Balloon" unique_id=966297223 node_paths=PackedStringArray("response_template")]
 unique_name_in_owner = true
 layout_mode = 1
