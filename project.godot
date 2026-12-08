@@ -25,6 +25,7 @@ ScenesManager="*uid://da08r74vierm"
 SignalHub="*uid://bhxvce1ohce2g"
 InventoryManager="*uid://bui0ulatxuwk2"
 GameManager="*uid://c84o11kmor7ds"
+SceneManager="*uid://ctkg8tvth6sgg"
 
 [dialogue_manager]
 

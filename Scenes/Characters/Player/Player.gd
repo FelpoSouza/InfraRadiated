@@ -472,3 +472,18 @@ func get_action_key_text(action_name: String) -> String:
 			return event.as_text().split(" ")[0]
 			
 	return "No Key Bound"
+	
+func set_spawn_transform(spawn_transform: Transform3D) -> void:
+	global_transform = spawn_transform
+
+	# Sincroniza os valores usados pelo BaseCharacter
+	target_position = global_position
+	target_rotation = rotation.y
+
+	# Reseta estados de movimentação
+	is_moving = false
+	is_turning = false
+
+	# Reseta o deslocamento da câmera
+	camera_offset = Vector3.ZERO
+	camera.global_transform = global_transform

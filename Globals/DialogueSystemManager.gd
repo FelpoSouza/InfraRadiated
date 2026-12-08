@@ -45,6 +45,11 @@ func show_dialog(data: NpcDialogueData, caller_node: Node) -> void:
 		
 	balloon = DIALOGUE_BALLOON.instantiate()
 	get_tree().current_scene.add_child(balloon)
+	var patienceBar : ProgressBar = balloon.get_node("Balloon/PatienceBar")
+	if patienceBar == null:
+		push_warning("No PatienceBar Detected!")
+	else:
+		patienceBar.value = data.patience
 	
 	balloon.start(data.dialogue_resource, data.dialogue_start_node, [dialogue_caller_node])
 	balloon.tree_exited.connect(_on_balloon_closed) 

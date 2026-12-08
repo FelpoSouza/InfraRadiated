@@ -29,7 +29,6 @@
 [ext_resource type="PackedScene" uid="uid://c1x3mttwpkj6y" path="res://Models/Detritos2.tscn" id="27_5bfh5"]
 [ext_resource type="PackedScene" uid="uid://b87mcsk3g4oub" path="res://Objects/Fogao.tscn" id="28_5bfh5"]
 [ext_resource type="PackedScene" uid="uid://cvw5dgxeb3rsw" path="res://Objects/Vidro1.tscn" id="28_g8vmv"]
-[ext_resource type="PackedScene" uid="uid://c25pyihxrd3q3" path="res://Models/porta1.tscn" id="28_revq3"]
 [ext_resource type="PackedScene" uid="uid://dr0o5hhxfkpdq" path="res://Objects/Microondas.tscn" id="29_eccb1"]
 [ext_resource type="PackedScene" uid="uid://c7p2bmwb6jt3h" path="res://Models/Teto2.tscn" id="30_5bfh5"]
 [ext_resource type="PackedScene" uid="uid://e0sdqnd57c3y" path="res://Scenes/Items/InvItem/battery.tscn" id="30_hdnp8"]
@@ -56,6 +55,8 @@
 [ext_resource type="PackedScene" uid="uid://b5b0ap0wstw56" path="res://Objects/Caixa.tscn" id="54_fpq6h"]
 [ext_resource type="PackedScene" uid="uid://y1pskokgfppo" path="res://Models/porta22.tscn" id="54_l7wh4"]
 [ext_resource type="PackedScene" uid="uid://dujjyrpif8epe" path="res://Models/teto2.glb" id="56_lfvnh"]
+[ext_resource type="PackedScene" uid="uid://ch6ve1aoi3br2" path="res://Scenes/Objects/Door/TeleDoor.tscn" id="56_wiqvj"]
+[ext_resource type="PackedScene" uid="uid://cblt0ivhtb781" path="res://Scenes/Objects/Door/FullDoor.tscn" id="57_wiqvj"]
 
 [sub_resource type="Resource" id="Resource_ebfwc"]
 script = ExtResource("5_c3sq0")
@@ -77,9 +78,6 @@ dialogue_resource = ExtResource("11_c3sq0")
 voice_sfxs = Array[AudioStream]([ExtResource("18_j0c1g")])
 seconds_per_step = 0.01
 metadata/_custom_type_script = "uid://bcdht27so0doc"
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_poanh"]
-size = Vector3(0.9354248, 1.480278, 0.6816406)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_l7wh4"]
 size = Vector3(0.52721405, 0.8574219, 0.10618591)
@@ -420,16 +418,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11.8
 [node name="vidro1" parent="objetos/banheiro" unique_id=591938072 instance=ExtResource("28_g8vmv")]
 transform = Transform3D(0.08308651, 0, 0.99654233, 0, 1, 0, -0.99654233, 0, 0.08308651, 12.499669, -0.22722645, -13.586996)
 
-[node name="porta" type="StaticBody3D" parent="." unique_id=1737093574]
-transform = Transform3D(-1.0536451, 0, -1.3136635e-07, 0, 0.99550635, 0, 1.5909599e-07, 0, -0.87, -1.0116359, -0.35024297, 2.904286)
-
-[node name="portas" parent="porta" unique_id=919608939 instance=ExtResource("28_revq3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 2.842171e-14, 0, 1, 0, 0, 0)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="porta" unique_id=1679060832]
-transform = Transform3D(0.9999992, -0.0012195922, 0.00023164763, 0.0012197362, 1, -0.000638993, -0.000230885, 0.00063926715, 0.99999976, -0.008036256, 0.82623124, -0.15929008)
-shape = SubResource("BoxShape3D_poanh")
-
 [node name="Battery" parent="." unique_id=1034379836 instance=ExtResource("30_hdnp8")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 1, 0, -3)
 
@@ -546,3 +534,9 @@ transform = Transform3D(-0.5284377, 0, -4.371139e-08, 0, 0.5, 0, 4.619749e-08, 0
 [node name="CollisionShape3D" type="CollisionShape3D" parent="KeyGenerator/portafundo" unique_id=131589957]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0005912781, 0.42754567, -0.021705627)
 shape = SubResource("BoxShape3D_l7wh4")
+
+[node name="TeleDoor" parent="." unique_id=1113936729 instance=ExtResource("56_wiqvj")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1, -0.25, 2.75)
+
+[node name="Node3D" parent="." unique_id=1566999636 instance=ExtResource("57_wiqvj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, -0.25, 3)

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://ch6ve1aoi3br2"]
+
+[ext_resource type="Script" uid="uid://cbfdyduescw8v" path="res://Scenes/Environment/Transition/LoadSceneObject.gd" id="5_8gv5p"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8gv5p"]
+size = Vector3(2.01, 1.975, 0.685)
+
+[node name="Node3D" type="Node3D" unique_id=1113936729]
+
+[node name="InteractArea" type="Area3D" parent="." unique_id=194539261]
+collision_layer = 32
+collision_mask = 32
+script = ExtResource("5_8gv5p")
+target_scene = "uid://c2274ef8shf6g"
+spawn_point_name = "House_Front"
+interactable_name = "Porta para Fora"
+interact_action = "para sair"
+
+[node name="SwitchCollision" type="CollisionShape3D" parent="InteractArea" unique_id=1729353895]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0741, 0)
+shape = SubResource("BoxShape3D_8gv5p")
